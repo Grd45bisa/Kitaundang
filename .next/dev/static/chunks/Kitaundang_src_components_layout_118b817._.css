@@ -1,0 +1,323 @@
+/* [project]/Kitaundang/src/components/layout/Navbar.module.css [app-client] (css) */
+.Navbar-module__BSKP3q__nav {
+  z-index: 100;
+  height: var(--nav-h);
+  transition: background .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+  border-bottom: 1px solid #0000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.Navbar-module__BSKP3q__nav.Navbar-module__BSKP3q__scrolled {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-color: var(--border-soft);
+  box-shadow: var(--shadow-xs);
+  background: #f7f3eceb;
+}
+
+.Navbar-module__BSKP3q__inner {
+  align-items: center;
+  gap: 32px;
+  height: 100%;
+  display: flex;
+}
+
+.Navbar-module__BSKP3q__brand {
+  color: var(--text);
+  flex-shrink: 0;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+}
+
+.Navbar-module__BSKP3q__brandMark {
+  background: var(--accent);
+  border-radius: 10px;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  overflow: hidden;
+}
+
+.Navbar-module__BSKP3q__brandImg {
+  object-fit: contain;
+  width: 24px;
+  height: 24px;
+}
+
+.Navbar-module__BSKP3q__navLinks {
+  gap: 28px;
+  margin-left: auto;
+  display: flex;
+}
+
+.Navbar-module__BSKP3q__navLinks a {
+  color: var(--muted);
+  transition: color .2s var(--ease);
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.Navbar-module__BSKP3q__navLinks a:hover {
+  color: var(--text);
+}
+
+.Navbar-module__BSKP3q__navActions {
+  flex-shrink: 0;
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+
+.Navbar-module__BSKP3q__toggle {
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  margin-left: auto;
+  padding: 8px;
+  display: none;
+}
+
+.Navbar-module__BSKP3q__toggle span {
+  background: var(--text);
+  height: 1.5px;
+  transition: transform .3s var(--ease), opacity .3s var(--ease);
+  transform-origin: center;
+  border-radius: 2px;
+  display: block;
+}
+
+.Navbar-module__BSKP3q__toggleOpen span:first-child {
+  transform: translateY(6.5px)rotate(45deg);
+}
+
+.Navbar-module__BSKP3q__toggleOpen span:nth-child(2) {
+  opacity: 0;
+}
+
+.Navbar-module__BSKP3q__toggleOpen span:nth-child(3) {
+  transform: translateY(-6.5px)rotate(-45deg);
+}
+
+.Navbar-module__BSKP3q__mobileMenu {
+  z-index: 99;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s var(--ease);
+  background: #1f293766;
+  display: none;
+  position: fixed;
+  inset: 0;
+}
+
+.Navbar-module__BSKP3q__mobileOpen {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.Navbar-module__BSKP3q__mobilePanel {
+  background: var(--surface);
+  width: min(320px, 85vw);
+  height: 100%;
+  padding: calc(var(--nav-h) + 24px) 28px 40px;
+  transition: transform .35s var(--ease-soft);
+  flex-direction: column;
+  gap: 32px;
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translateX(100%);
+}
+
+.Navbar-module__BSKP3q__mobileOpen .Navbar-module__BSKP3q__mobilePanel {
+  transform: translateX(0);
+}
+
+.Navbar-module__BSKP3q__mobileLinks {
+  flex-direction: column;
+  gap: 4px;
+  display: flex;
+}
+
+.Navbar-module__BSKP3q__mobileLinks a {
+  color: var(--text);
+  border-bottom: 1px solid var(--border-soft);
+  transition: color .2s var(--ease);
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.Navbar-module__BSKP3q__mobileLinks a:hover {
+  color: var(--primary);
+}
+
+.Navbar-module__BSKP3q__mobileCtas {
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto;
+  display: flex;
+}
+
+@media (max-width: 920px) {
+  .Navbar-module__BSKP3q__navLinks, .Navbar-module__BSKP3q__navActions {
+    display: none;
+  }
+
+  .Navbar-module__BSKP3q__toggle {
+    display: flex;
+  }
+
+  .Navbar-module__BSKP3q__mobileMenu {
+    display: block;
+  }
+}
+
+/* [project]/Kitaundang/src/components/layout/Footer.module.css [app-client] (css) */
+.Footer-module__iErdpG__footer {
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  margin-top: 0;
+  padding-top: 72px;
+  padding-bottom: 32px;
+}
+
+.Footer-module__iErdpG__grid {
+  border-bottom: 1px solid #ffffff14;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 48px;
+  display: grid;
+}
+
+@media (max-width: 920px) {
+  .Footer-module__iErdpG__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .Footer-module__iErdpG__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+.Footer-module__iErdpG__brandLink {
+  color: #fff;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+}
+
+.Footer-module__iErdpG__brandMark {
+  background: var(--accent);
+  border-radius: 12px;
+  flex-shrink: 0;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  overflow: hidden;
+}
+
+.Footer-module__iErdpG__about {
+  color: #b9b6b0;
+  max-width: 34ch;
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.Footer-module__iErdpG__socials {
+  gap: 10px;
+  margin-top: 20px;
+  display: flex;
+}
+
+.Footer-module__iErdpG__socials a {
+  color: #b9b6b0;
+  width: 36px;
+  height: 36px;
+  transition: background .2s var(--ease), color .2s var(--ease);
+  border: 1px solid #ffffff1f;
+  border-radius: 8px;
+  place-items: center;
+  display: grid;
+}
+
+.Footer-module__iErdpG__socials a:hover {
+  background: var(--accent);
+  color: #1a1f1b;
+}
+
+.Footer-module__iErdpG__socials svg {
+  width: 16px;
+  height: 16px;
+}
+
+.Footer-module__iErdpG__col h4 {
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 18px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.Footer-module__iErdpG__col ul {
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+}
+
+.Footer-module__iErdpG__col a, .Footer-module__iErdpG__col li {
+  color: #b9b6b0;
+  transition: color .2s var(--ease);
+  font-size: 14px;
+}
+
+.Footer-module__iErdpG__col a:hover {
+  color: #fff;
+}
+
+.Footer-module__iErdpG__bottom {
+  color: #7a7773;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 28px;
+  font-size: 13px;
+  display: flex;
+}
+
+.Footer-module__iErdpG__bottomLinks {
+  gap: 20px;
+  display: flex;
+}
+
+.Footer-module__iErdpG__bottomLinks a {
+  color: #7a7773;
+  transition: color .2s var(--ease);
+}
+
+.Footer-module__iErdpG__bottomLinks a:hover {
+  color: #fff;
+}
+
+/*# sourceMappingURL=Kitaundang_src_components_layout_118b817._.css.map*/

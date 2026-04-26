@@ -1,0 +1,3 @@
+{
+  "/(public)/kategori/[slug]/page": "app/(public)/kategori/[slug]/page.js"
+}

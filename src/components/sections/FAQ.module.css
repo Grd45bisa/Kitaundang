@@ -1,0 +1,83 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: start;
+}
+@media (max-width: 920px) { .grid { grid-template-columns: 1fr; gap: 32px; } }
+
+.aside {
+  position: sticky;
+  top: calc(var(--nav-h) + 24px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+@media (max-width: 920px) { .aside { position: static; } }
+
+.list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-soft);
+}
+
+.item { border-bottom: 1px solid var(--border-soft); }
+
+.question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 22px 0;
+  font-size: 15.5px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--text);
+  transition: color .2s var(--ease);
+}
+.question:hover { color: var(--primary); }
+
+.plus {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  flex-shrink: 0;
+  position: relative;
+  transition: background .2s var(--ease), border-color .2s var(--ease);
+}
+.plus::before, .plus::after {
+  content: '';
+  position: absolute;
+  background: var(--text);
+  top: 50%; left: 50%;
+  border-radius: 2px;
+  transition: transform .3s var(--ease), background .2s var(--ease);
+}
+.plus::before { width: 10px; height: 1.5px; transform: translate(-50%, -50%); }
+.plus::after  { width: 1.5px; height: 10px; transform: translate(-50%, -50%); }
+
+.itemOpen .plus { background: var(--primary); border-color: var(--primary); }
+.itemOpen .plus::before { background: #fff; }
+.itemOpen .plus::after  { background: #fff; transform: translate(-50%, -50%) rotate(90deg); }
+
+.answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows .38s var(--ease), opacity .28s var(--ease);
+}
+.itemOpen .answer {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.answerInner {
+  overflow: hidden;
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.75;
+  padding-bottom: 0;
+  transition: padding-bottom .38s var(--ease);
+}
+.itemOpen .answerInner { padding-bottom: 24px; }

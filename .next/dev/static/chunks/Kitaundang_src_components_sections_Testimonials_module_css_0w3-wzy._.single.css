@@ -1,0 +1,108 @@
+/* [project]/Kitaundang/src/components/sections/Testimonials.module.css [app-client] (css) */
+.Testimonials-module__j0UJtW__section {
+  background: var(--surface-alt);
+}
+
+.Testimonials-module__j0UJtW__grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  display: grid;
+}
+
+@media (max-width: 840px) {
+  .Testimonials-module__j0UJtW__grid {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-inline: 24px;
+    scrollbar-width: none;
+    cursor: grab;
+    gap: 16px;
+    margin-inline: -24px;
+    padding-bottom: 4px;
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .Testimonials-module__j0UJtW__grid:active {
+    cursor: grabbing;
+  }
+
+  .Testimonials-module__j0UJtW__grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .Testimonials-module__j0UJtW__card {
+    scroll-snap-align: start;
+    flex: 0 0 min(80vw, 320px);
+  }
+}
+
+@media (max-width: 480px) {
+  .Testimonials-module__j0UJtW__grid {
+    gap: 14px;
+    margin-inline: -20px;
+    padding-inline: 20px;
+  }
+
+  .Testimonials-module__j0UJtW__card {
+    flex: 0 0 min(88vw, 300px);
+  }
+}
+
+.Testimonials-module__j0UJtW__card {
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px 26px 26px;
+  display: flex;
+}
+
+.Testimonials-module__j0UJtW__stars {
+  color: var(--accent);
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.Testimonials-module__j0UJtW__quote {
+  color: var(--text);
+  flex: 1;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.Testimonials-module__j0UJtW__meta {
+  border-top: 1px solid var(--border-soft);
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  display: flex;
+}
+
+.Testimonials-module__j0UJtW__avatar {
+  background: var(--surface-alt);
+  width: 40px;
+  height: 40px;
+  color: var(--primary);
+  border-radius: 50%;
+  flex-shrink: 0;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  display: grid;
+}
+
+.Testimonials-module__j0UJtW__name {
+  color: var(--text);
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.Testimonials-module__j0UJtW__loc {
+  color: var(--muted);
+  margin-top: 2px;
+  font-size: 12.5px;
+}
+
+/*# sourceMappingURL=Kitaundang_src_components_sections_Testimonials_module_css_0w3-wzy._.single.css.map*/

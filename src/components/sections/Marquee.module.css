@@ -1,0 +1,18 @@
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  padding-inline: 20px;
+  white-space: nowrap;
+}
+.item svg { width: 14px; height: 14px; color: var(--primary); flex-shrink: 0; }
+.sep {
+  display: inline-block;
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--border);
+  margin-left: 20px;
+}

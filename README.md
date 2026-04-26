@@ -363,9 +363,35 @@ Karena admin bersifat internal, kebutuhan dasarnya:
 - role minimal `admin`
 - audit dasar untuk perubahan penting jika nanti dibutuhkan
 
+### Mode sementara untuk development
+
+Untuk tahap sekarang, auth admin dibuat sementara dalam mode dummy:
+
+- route login ada di `/admin/login`
+- tidak ada form email dan password
+- cukup satu tombol login
+- saat tombol ditekan, user langsung masuk ke `/admin`
+- belum ada validasi database, session production, atau proteksi login sungguhan
+
+Tujuan mode ini adalah mempercepat pengerjaan UI admin dan dashboard terlebih dahulu sebelum backend auth dibangun.
+
 ## Dashboard Admin dan HTML Template
 
 Admin dashboard akan punya fitur untuk menyimpan template berbasis HTML.
+
+### Isi dashboard yang disarankan untuk tahap awal
+
+Dashboard awal sebaiknya berisi:
+
+- summary card untuk template aktif
+- summary card untuk kategori acara
+- summary card untuk order yang masuk
+- summary card untuk undangan yang sudah publish
+- quick actions admin
+- pipeline status order
+- recent orders
+- kesehatan katalog template per kategori
+- aktivitas terbaru tim admin
 
 Kemungkinan ada 2 pendekatan:
 

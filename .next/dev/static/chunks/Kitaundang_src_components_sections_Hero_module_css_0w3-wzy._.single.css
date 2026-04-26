@@ -1,0 +1,314 @@
+/* [project]/Kitaundang/src/components/sections/Hero.module.css [app-client] (css) */
+.Hero-module__Mr_-yW__hero {
+  padding-top: calc(var(--nav-h) + 72px);
+  padding-bottom: 88px;
+}
+
+.Hero-module__Mr_-yW__grid {
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 64px;
+  display: grid;
+}
+
+.Hero-module__Mr_-yW__h1 {
+  font-family: var(--font-serif, Georgia, serif);
+  letter-spacing: -.025em;
+  color: var(--text);
+  margin-top: 20px;
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.Hero-module__Mr_-yW__h1 em {
+  color: var(--primary);
+  font-style: italic;
+}
+
+.Hero-module__Mr_-yW__lede {
+  margin-top: 20px;
+}
+
+.Hero-module__Mr_-yW__actions {
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+  display: flex;
+}
+
+.Hero-module__Mr_-yW__meta {
+  align-items: center;
+  gap: 14px;
+  margin-top: 36px;
+  display: flex;
+}
+
+.Hero-module__Mr_-yW__avatars {
+  display: flex;
+}
+
+.Hero-module__Mr_-yW__avatars span {
+  background: var(--surface-alt);
+  border: 2px solid var(--bg);
+  width: 34px;
+  height: 34px;
+  color: var(--muted);
+  border-radius: 50%;
+  place-items: center;
+  margin-left: -8px;
+  font-size: 10px;
+  font-weight: 600;
+  display: grid;
+}
+
+.Hero-module__Mr_-yW__avatars span:first-child {
+  margin-left: 0;
+}
+
+.Hero-module__Mr_-yW__stars {
+  color: var(--accent);
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.Hero-module__Mr_-yW__metaText {
+  color: var(--muted);
+  margin-top: 2px;
+  font-size: 13.5px;
+}
+
+.Hero-module__Mr_-yW__metaText strong {
+  color: var(--text);
+}
+
+.Hero-module__Mr_-yW__visual {
+  opacity: 0;
+  min-height: 520px;
+  transition: opacity .8s var(--ease-soft), transform .8s var(--ease-soft);
+  justify-content: center;
+  display: flex;
+  position: relative;
+  transform: translateY(24px);
+}
+
+.Hero-module__Mr_-yW__visual.Hero-module__Mr_-yW__visible {
+  opacity: 1;
+  transform: none;
+}
+
+.Hero-module__Mr_-yW__visual:before {
+  content: "";
+  aspect-ratio: 1;
+  pointer-events: none;
+  background: radial-gradient(circle, #c8a96b24 0%, #0000 70%);
+  border-radius: 50%;
+  width: 88%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.Hero-module__Mr_-yW__phone {
+  width: 240px;
+  box-shadow: var(--shadow-lg);
+  transition: transform .5s var(--ease-soft);
+  background: #1a1f1b;
+  border-radius: 36px;
+  align-self: center;
+  padding: 14px 10px 10px;
+  position: relative;
+}
+
+.Hero-module__Mr_-yW__visual:hover .Hero-module__Mr_-yW__phone {
+  transform: translateY(-6px);
+}
+
+.Hero-module__Mr_-yW__notch {
+  background: #1a1f1b;
+  border-radius: 0 0 12px 12px;
+  width: 60px;
+  height: 18px;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+.Hero-module__Mr_-yW__screen {
+  background: var(--surface-alt);
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.Hero-module__Mr_-yW__cover {
+  aspect-ratio: 9 / 14;
+  position: relative;
+  overflow: hidden;
+}
+
+.Hero-module__Mr_-yW__coverImg {
+  object-fit: cover;
+}
+
+.Hero-module__Mr_-yW__foot {
+  background: var(--surface);
+  color: var(--muted);
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  font-size: 9.5px;
+  font-weight: 500;
+  display: flex;
+}
+
+.Hero-module__Mr_-yW__pill {
+  background: var(--primary);
+  color: #fff;
+  border-radius: 999px;
+  flex-shrink: 0;
+  padding: 3px 9px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.Hero-module__Mr_-yW__floatCard {
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  animation: 4s ease-in-out infinite Hero-module__Mr_-yW__float;
+  display: flex;
+  position: absolute;
+}
+
+.Hero-module__Mr_-yW__floatCard.Hero-module__Mr_-yW__top {
+  animation-delay: 0s;
+  top: 60px;
+  left: -20px;
+}
+
+.Hero-module__Mr_-yW__floatCard.Hero-module__Mr_-yW__bottom {
+  animation-delay: 2s;
+  bottom: 60px;
+  right: -20px;
+}
+
+.Hero-module__Mr_-yW__dot {
+  background: var(--surface-alt);
+  border-radius: 50%;
+  flex-shrink: 0;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  display: grid;
+}
+
+.Hero-module__Mr_-yW__dot svg {
+  width: 14px;
+  height: 14px;
+  color: var(--primary);
+}
+
+.Hero-module__Mr_-yW__dotGreen {
+  background: #d8ead8;
+}
+
+.Hero-module__Mr_-yW__label {
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 500;
+}
+
+.Hero-module__Mr_-yW__value {
+  color: var(--text);
+  margin-top: 1px;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+@keyframes Hero-module__Mr_-yW__float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 1120px) {
+  .Hero-module__Mr_-yW__h1 {
+    font-size: 46px;
+  }
+}
+
+@media (max-width: 920px) {
+  .Hero-module__Mr_-yW__grid {
+    text-align: center;
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .Hero-module__Mr_-yW__actions, .Hero-module__Mr_-yW__meta {
+    justify-content: center;
+  }
+
+  .Hero-module__Mr_-yW__h1 {
+    font-size: 40px;
+  }
+
+  .Hero-module__Mr_-yW__lede {
+    margin-inline: auto;
+  }
+
+  .Hero-module__Mr_-yW__visual {
+    min-height: 420px;
+  }
+
+  .Hero-module__Mr_-yW__floatCard.Hero-module__Mr_-yW__top {
+    left: 0;
+  }
+
+  .Hero-module__Mr_-yW__floatCard.Hero-module__Mr_-yW__bottom {
+    right: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .Hero-module__Mr_-yW__hero {
+    padding-top: calc(var(--nav-h) + 36px);
+    padding-bottom: 56px;
+  }
+
+  .Hero-module__Mr_-yW__h1 {
+    font-size: 30px;
+  }
+
+  .Hero-module__Mr_-yW__actions .Hero-module__Mr_-yW__btn {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .Hero-module__Mr_-yW__phone {
+    width: 200px;
+  }
+
+  .Hero-module__Mr_-yW__floatCard {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .Hero-module__Mr_-yW__floatCard.Hero-module__Mr_-yW__top {
+    left: -8px;
+  }
+
+  .Hero-module__Mr_-yW__floatCard.Hero-module__Mr_-yW__bottom {
+    right: -8px;
+  }
+}
+
+/*# sourceMappingURL=Kitaundang_src_components_sections_Hero_module_css_0w3-wzy._.single.css.map*/

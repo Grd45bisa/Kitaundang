@@ -1,0 +1,292 @@
+/* [project]/src/components/sections/Templates.module.css [app-client] (css) */
+.Templates-module__3LEl5a__head {
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+  display: flex;
+}
+
+.Templates-module__3LEl5a__headLeft {
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  max-width: 600px;
+  display: flex;
+}
+
+.Templates-module__3LEl5a__headLeft .Templates-module__3LEl5a__eyebrow {
+  justify-content: center;
+}
+
+.Templates-module__3LEl5a__tabs {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  display: flex;
+}
+
+.Templates-module__3LEl5a__tab {
+  color: var(--muted);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: background .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.Templates-module__3LEl5a__tab:hover {
+  color: var(--text);
+  border-color: #c8bfb0;
+}
+
+.Templates-module__3LEl5a__tabActive {
+  color: #fff;
+  border: 1px solid var(--text);
+  background: var(--text);
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 540px) {
+  .Templates-module__3LEl5a__tabs {
+    gap: 6px;
+  }
+
+  .Templates-module__3LEl5a__tab, .Templates-module__3LEl5a__tabActive {
+    padding: 7px 14px;
+    font-size: 12.5px;
+  }
+}
+
+.Templates-module__3LEl5a__grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  display: grid;
+}
+
+@media (max-width: 840px) {
+  .Templates-module__3LEl5a__grid {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-inline: 24px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+    gap: 16px;
+    margin-inline: -24px;
+    padding-bottom: 4px;
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .Templates-module__3LEl5a__grid:active {
+    cursor: grabbing;
+  }
+
+  .Templates-module__3LEl5a__grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .Templates-module__3LEl5a__card {
+    scroll-snap-align: start;
+    flex: 0 0 min(55vw, 300px);
+  }
+}
+
+@media (max-width: 540px) {
+  .Templates-module__3LEl5a__grid {
+    gap: 14px;
+    margin-inline: -20px;
+    padding-inline: 20px;
+  }
+
+  .Templates-module__3LEl5a__card {
+    flex: 0 0 min(76vw, 270px);
+  }
+}
+
+.Templates-module__3LEl5a__card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease);
+  flex-direction: column;
+  display: flex;
+  overflow: hidden;
+}
+
+.Templates-module__3LEl5a__card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: #d4c8af;
+  transform: translateY(-4px);
+}
+
+.Templates-module__3LEl5a__thumb {
+  aspect-ratio: 3 / 4;
+  background: var(--surface-alt);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.Templates-module__3LEl5a__thumbSage {
+  background: #dde6dc;
+}
+
+.Templates-module__3LEl5a__thumbCream {
+  background: #f0e8d8;
+}
+
+.Templates-module__3LEl5a__thumbStone {
+  background: #e5ddd0;
+}
+
+.Templates-module__3LEl5a__thumb:after {
+  content: "";
+  opacity: 0;
+  transition: opacity .35s var(--ease);
+  background: #fffdf92e;
+  position: absolute;
+  inset: 0;
+}
+
+.Templates-module__3LEl5a__card:hover .Templates-module__3LEl5a__thumb:after {
+  opacity: 1;
+}
+
+.Templates-module__3LEl5a__frame {
+  border: 1px solid #1f29371a;
+  position: absolute;
+  inset: 18px;
+}
+
+.Templates-module__3LEl5a__badge {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  z-index: 2;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+
+.Templates-module__3LEl5a__badgeGold {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.Templates-module__3LEl5a__preview {
+  text-align: center;
+  z-index: 1;
+  padding: 22px;
+  position: relative;
+}
+
+.Templates-module__3LEl5a__previewLabel {
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.Templates-module__3LEl5a__previewTitle {
+  font-family: var(--font-serif, Georgia, serif);
+  color: #2e3d35;
+  margin-top: 8px;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.15;
+}
+
+.Templates-module__3LEl5a__previewDate {
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 10px;
+  font-size: 9.5px;
+  display: block;
+}
+
+.Templates-module__3LEl5a__body {
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px 20px;
+  display: flex;
+}
+
+@media (max-width: 640px) {
+  .Templates-module__3LEl5a__body {
+    padding: 16px 18px 18px;
+  }
+}
+
+.Templates-module__3LEl5a__bodyName {
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.Templates-module__3LEl5a__bodyTag {
+  color: var(--muted);
+  margin-top: 2px;
+  font-size: 12.5px;
+  display: block;
+}
+
+.Templates-module__3LEl5a__arrow {
+  border: 1px solid var(--border);
+  width: 32px;
+  height: 32px;
+  color: var(--text);
+  transition: background .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
+  border-radius: 50%;
+  flex-shrink: 0;
+  place-items: center;
+  display: grid;
+}
+
+.Templates-module__3LEl5a__card:hover .Templates-module__3LEl5a__arrow {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.Templates-module__3LEl5a__arrow svg {
+  width: 14px;
+  height: 14px;
+}
+
+.Templates-module__3LEl5a__footer {
+  justify-content: center;
+  margin-top: 48px;
+  display: flex;
+}
+
+@media (max-width: 640px) {
+  .Templates-module__3LEl5a__footer {
+    margin-top: 28px;
+  }
+
+  .Templates-module__3LEl5a__footer .Templates-module__3LEl5a__btn {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=src_components_sections_Templates_module_css_0w3-wzy._.single.css.map*/

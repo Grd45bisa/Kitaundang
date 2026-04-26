@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/sections/Marquee.module.css"],"sourcesContent":[".item {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  font-size: 13px;\n  font-weight: 500;\n  color: var(--muted);\n  padding-inline: 20px;\n  white-space: nowrap;\n}\n.item svg { width: 14px; height: 14px; color: var(--primary); flex-shrink: 0; }\n.sep {\n  display: inline-block;\n  width: 4px; height: 4px;\n  border-radius: 50%;\n  background: var(--border);\n  margin-left: 20px;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;AAUA;;;;;;;AACA"}}]
+}

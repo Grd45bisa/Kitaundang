@@ -1,0 +1,56 @@
+/* [project]/Kitaundang/src/components/sections/HowItWorks.module.css [app-client] (css) */
+.HowItWorks-module__DonFqq__steps {
+  counter-reset: steps;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  display: grid;
+}
+
+@media (max-width: 1024px) {
+  .HowItWorks-module__DonFqq__steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .HowItWorks-module__DonFqq__steps {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+.HowItWorks-module__DonFqq__step {
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  transition: box-shadow .3s var(--ease);
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px 24px 32px;
+  display: flex;
+}
+
+.HowItWorks-module__DonFqq__step:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.HowItWorks-module__DonFqq__num {
+  font-family: var(--font-serif, Georgia, serif);
+  color: var(--accent);
+  font-size: 32px;
+  font-style: italic;
+  line-height: 1;
+}
+
+.HowItWorks-module__DonFqq__step h3 {
+  font-size: 16.5px;
+  font-weight: 600;
+}
+
+.HowItWorks-module__DonFqq__step p {
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+/*# sourceMappingURL=Kitaundang_src_components_sections_HowItWorks_module_css_0w3-wzy._.single.css.map*/

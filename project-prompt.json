@@ -1,0 +1,84 @@
+{
+  "project_name": "Kitaundang",
+  "current_phase": "admin_prototype_without_database",
+  "instruction": "Lanjutkan pengembangan project Kitaundang dengan fokus pada area admin prototype terlebih dahulu, tanpa koneksi database dan tanpa autentikasi sungguhan.",
+  "auth_rule": {
+    "mode": "dummy",
+    "login_behavior": "Saat user membuka /admin/login dan menekan tombol login, user langsung masuk ke /admin tanpa isi form, tanpa email, tanpa password, dan tanpa validasi backend.",
+    "reason": "Tahap ini belum fokus ke database dan auth production.",
+    "do_not_build_yet": [
+      "database auth",
+      "session storage production",
+      "password validation",
+      "OTP",
+      "role management kompleks"
+    ]
+  },
+  "dashboard_rule": {
+    "goal": "Dashboard admin harus terlihat realistis, rapi, premium, dan benar-benar menggambarkan alur kerja internal Kitaundang.",
+    "must_include": [
+      "summary cards untuk template aktif, kategori, order minggu ini, dan undangan published",
+      "quick actions admin",
+      "pipeline status order",
+      "recent orders table",
+      "template health per kategori",
+      "recent admin activity"
+    ],
+    "content_direction": [
+      "dashboard harus fokus ke template katalog",
+      "dashboard harus fokus ke order customer",
+      "dashboard harus fokus ke invitation yang sudah atau belum publish",
+      "dashboard harus menyiapkan pondasi untuk CRUD admin di tahap berikutnya"
+    ]
+  },
+  "admin_sections": [
+    {
+      "route": "/admin",
+      "content": [
+        "overview",
+        "summary stats",
+        "quick actions",
+        "pipeline",
+        "recent orders",
+        "template category health",
+        "recent activity"
+      ]
+    },
+    {
+      "route": "/admin/templates",
+      "content": [
+        "placeholder rapi untuk future CRUD template",
+        "catatan bahwa nanti admin bisa simpan thumbnail, slug, kategori, preview, dan HTML template"
+      ]
+    },
+    {
+      "route": "/admin/orders",
+      "content": [
+        "placeholder rapi untuk daftar order customer",
+        "catatan status order dari masuk sampai publish"
+      ]
+    },
+    {
+      "route": "/admin/invitations",
+      "content": [
+        "placeholder rapi untuk undangan customer",
+        "catatan status publish, preview, dan revisi"
+      ]
+    },
+    {
+      "route": "/admin/categories",
+      "content": [
+        "placeholder rapi untuk kategori undangan",
+        "catatan untuk SEO dan pengelompokan template"
+      ]
+    }
+  ],
+  "ui_rules": [
+    "Tampilan admin harus berbeda dari halaman publik tetapi tetap satu identitas brand.",
+    "Gunakan layout sidebar dan content area agar scalable.",
+    "Jangan tampilkan form login yang tidak berfungsi.",
+    "Lebih baik satu tombol login langsung masuk daripada fake form input.",
+    "Gunakan mock data statis yang realistis agar dashboard terasa hidup."
+  ],
+  "note_for_assets": "Jika nanti dashboard butuh thumbnail template atau gambar preview, copy dan paste asset gambar ke folder public yang sesuai seperti public/images/templates atau public/logos."
+}
