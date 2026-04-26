@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Kitaundang/src/components/sections/HowItWorks.module.css"],"sourcesContent":[".steps {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 24px;\n  counter-reset: steps;\n}\n@media (max-width: 1024px) { .steps { grid-template-columns: repeat(2, 1fr); } }\n@media (max-width: 540px) { .steps { grid-template-columns: 1fr; gap: 16px; } }\n\n.step {\n  background: var(--surface);\n  border: 1px solid var(--border-soft);\n  border-radius: var(--radius-lg);\n  padding: 28px 24px 32px;\n  display: flex;\n  flex-direction: column;\n  gap: 12px;\n  transition: box-shadow .3s var(--ease);\n}\n.step:hover { box-shadow: var(--shadow-md); }\n\n.num {\n  font-family: var(--font-serif, Georgia, serif);\n  font-size: 32px;\n  font-style: italic;\n  color: var(--accent);\n  line-height: 1;\n}\n\n.step h3 { font-size: 16.5px; font-weight: 600; }\n.step p { font-size: 14.5px; color: var(--muted); line-height: 1.65; }\n"],"names":[],"mappings":"AAAA;;;;;;;AAMA;EAA6B;;;;;AAC7B;EAA4B;;;;;;AAE5B;;;;;;;;;;;AAUA;;;;AAEA;;;;;;;;AAQA;;;;;AACA"}}]
-}
